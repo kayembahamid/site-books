@@ -486,6 +486,18 @@ a  { color: var(--rose); }
   align-items: center;
 }
 .book.flip .book-art { order: 2; }
+/* a book section that has no cover yet: the text takes the whole row */
+.book.no-art .book-grid { grid-template-columns: minmax(0, 1fr); }
+.book.no-art .book-info { max-width: 62ch; }
+.book-points b { color: #fff; font-weight: 600; }
+.book-price {
+  font-family: var(--mono);
+  font-size: var(--t-mono);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--rose-lit);
+  margin: 0 0 1.1rem;
+}
 
 .book-art {
   position: relative;
